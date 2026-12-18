@@ -307,9 +307,9 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,text
 <p class="kick">Contato</p>
 <h2>Vamos conversar sobre a sua decisão</h2>
 <p class="intro">Conte em poucas linhas o contexto. Respondo com uma proposta de conversa de diagnóstico.</p>
-<p><b>WhatsApp</b><a href="https://wa.me/5548998205161?text=Ol%C3%A1%20P%C3%A2mela%2C%20vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar." rel="noopener">+55 48 99820-5161</a></p>
+<p><b>WhatsApp</b><a href="#contato" id="wapp">Conversar pelo WhatsApp</a></p>
 <p><b>E-mail</b><a href="#contato" id="mail">Escrever por e-mail</a></p>
-<p><b>LinkedIn</b><a href="https://www.linkedin.com/in/pamelarugonidresch" rel="me noopener">linkedin.com/in/pamelarugonidresch</a></p>
+<p><b>LinkedIn</b><a href="https://www.linkedin.com/in/pamelarugonidresch" rel="me noopener">Ver perfil no LinkedIn</a></p>
 </div>
 <form id="f">
 <label>Nome<input id="nome" name="nome" required autocomplete="name"></label>
@@ -335,10 +335,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <script>
 {
 const f=document.getElementById('f'),ok=document.getElementById('ok');
-const u=['pamelarugoni','gmail.com'].join('@'),wa='5548998205161';
+const u=['pamelarugoni','gmail.com'].join('@'),wa=['55','48','998','205','161'].join('');
 const say=t=>{ok.textContent=t;ok.style.display='block'};
 const val=id=>document.getElementById(id).value.trim();
 const body=()=>['Nome: '+val('nome'),'E-mail: '+val('email'),'Empresa: '+val('empresa'),'Cargo: '+val('cargo'),'Tema: '+val('tema'),'',val('msg')].join('\n');
+document.getElementById('wapp').addEventListener('click',e=>{e.preventDefault();window.open('https://wa.me/'+wa+'?text='+encodeURIComponent('Olá Pâmela, vim pelo seu site e gostaria de conversar.'),'_blank','noopener')});
 document.getElementById('mail').addEventListener('click',e=>{e.preventDefault();location.href='mailto:'+u+'?subject='+encodeURIComponent('Contato pelo site')});
 let via='wa';f.querySelectorAll('button[data-via]').forEach(b=>b.addEventListener('click',()=>{via=b.dataset.via}));
 f.addEventListener('submit',e=>{
