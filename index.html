@@ -20,6 +20,8 @@
 <meta property="og:description" content="Regulação, medição e modelo de negócio para distribuidoras, comercializadoras, energytechs e investidores no mercado de energia brasileiro.">
 <meta property="og:url" content="https://rugoni.github.io/">
 <meta property="og:image" content="https://rugoni.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#173a6a">
 <script type="application/ld+json">
@@ -33,7 +35,7 @@
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Estruturação de times de produto e Forward Deployed Engineering","description":"Desenho organizacional, papéis, governança e modelo de Forward Deployed Engineering para empresas de tecnologia do setor elétrico."}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Capacitação em disciplina de produto para energia","description":"Formação de times em gestão de produto aplicada ao setor elétrico regulado."}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"Brazil power market entry","description":"Market brief, regulatory due diligence and partner mapping for international investors."}}]}},
-{"@type":"Person","@id":"https://rugoni.github.io/#pamela","name":"Pâmela Rugoni Dresch","jobTitle":"Consultora em mercado de energia","url":"https://rugoni.github.io/","sameAs":["https://www.linkedin.com/in/pamelarugonidresch"],"hasCredential":[{"@type":"EducationalOccupationalCredential","credentialCategory":"degree","name":"Engenharia Elétrica"},{"@type":"EducationalOccupationalCredential","credentialCategory":"degree","name":"Mestrado em Engenharia Elétrica e Computação"}],"knowsLanguage":["pt-BR","en"]},
+{"@type":"Person","@id":"https://rugoni.github.io/#pamela","name":"Pâmela Rugoni Dresch","jobTitle":"Consultora em mercado de energia","image":"https://rugoni.github.io/pamela-rugoni-dresch.jpg","url":"https://rugoni.github.io/","sameAs":["https://www.linkedin.com/in/pamelarugonidresch"],"hasCredential":[{"@type":"EducationalOccupationalCredential","credentialCategory":"degree","name":"Engenharia Elétrica"},{"@type":"EducationalOccupationalCredential","credentialCategory":"degree","name":"Mestrado em Engenharia Elétrica e Computação"}],"knowsLanguage":["pt-BR","en"]},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Que tipo de organização você atende?","acceptedAnswer":{"@type":"Answer","text":"Distribuidoras, geradoras, transmissoras, comercializadoras, varejistas, energytechs, fabricantes e investidores internacionais que precisam tomar decisões ligadas a regulação, medição ou novos modelos de negócio."}},
 {"@type":"Question","name":"Como funciona a contratação?","acceptedAnswer":{"@type":"Answer","text":"Após uma conversa de diagnóstico, envio uma proposta com escopo, entregáveis, cronograma e honorário. Os formatos mais comuns são projeto fechado, retainer mensal de advisory e estudos específicos."}},
@@ -211,16 +213,16 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,text
 <style>
 .prof{background:var(--soft)}
 .prof .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
-.photo{aspect-ratio:4/5;background:light-dark(#e9ecf1,#1b222d);display:flex;align-items:flex-end;padding:20px;color:var(--mute);font-size:14px}
+.photo{display:block;width:100%;max-width:340px;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover}
 .prof .quote{font:300 clamp(24px,2.6vw,32px)/1.25 Newsreader,Georgia,serif;margin:0 0 24px;max-width:28ch}
 .prof dl{margin:28px 0 0;border-top:1px solid var(--line)}
 .prof dl div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
 .prof dt{font-weight:500}
 .prof dd{margin:0;color:var(--mute);font-size:15.5px}
-@media(max-width:820px){.prof .wrap{grid-template-columns:minmax(0,1fr)}.photo{max-width:360px}.prof dl div{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(max-width:820px){.prof .wrap{grid-template-columns:minmax(0,1fr)}.photo{max-width:240px}.prof dl div{grid-template-columns:minmax(0,1fr);gap:2px}}
 </style>
 <section class="band prof" id="perfil"><div class="wrap">
-<div class="photo" role="img" aria-label="Foto de Pâmela Rugoni Dresch, consultora em mercado de energia">Espaço para sua foto profissional</div>
+<img class="photo" src="pamela-rugoni-dresch.jpg" width="400" height="400" alt="Pâmela Rugoni Dresch, consultora em mercado de energia">
 <div>
 <p class="kick">Perfil</p>
 <h2>Pâmela Rugoni Dresch</h2>
@@ -296,6 +298,7 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,text
 .ct input,.ct select,.ct textarea{font:16px Inter,sans-serif;padding:12px 2px;min-height:48px;border:0;border-bottom:1px solid var(--mute);background:transparent;color:var(--ink);border-radius:0}
 .ct select{padding-inline:0}
 .ct .btn{justify-self:start}
+.sendrow{display:flex;flex-wrap:wrap;gap:12px}
 #ok{display:none;grid-column:1/-1;padding:14px 16px;background:var(--soft);border-left:2px solid var(--acc)}
 @media(max-width:860px){.ct .wrap,.ct form{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -304,19 +307,18 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,text
 <p class="kick">Contato</p>
 <h2>Vamos conversar sobre a sua decisão</h2>
 <p class="intro">Conte em poucas linhas o contexto. Respondo com uma proposta de conversa de diagnóstico.</p>
-<p><b>Mensagem direta</b>Use o formulário ao lado. A mensagem chega diretamente à minha caixa de entrada.</p>
+<p><b>WhatsApp</b><a href="https://wa.me/5548998205161?text=Ol%C3%A1%20P%C3%A2mela%2C%20vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar." rel="noopener">+55 48 99820-5161</a></p>
+<p><b>E-mail</b><a href="#contato" id="mail">Escrever por e-mail</a></p>
 <p><b>LinkedIn</b><a href="https://www.linkedin.com/in/pamelarugonidresch" rel="me noopener">linkedin.com/in/pamelarugonidresch</a></p>
 </div>
-<form id="f" action="https://formspree.io/f/SEU_ID_FORMSPREE" method="POST">
-<input type="text" name="_gotcha" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-<input type="hidden" name="_subject" value="Novo contato pelo site">
+<form id="f">
 <label>Nome<input id="nome" name="nome" required autocomplete="name"></label>
-<label>E-mail<input id="email" name="_replyto" type="email" required autocomplete="email"></label>
+<label>E-mail<input id="email" name="email" type="email" required autocomplete="email"></label>
 <label>Empresa<input id="empresa" name="empresa" autocomplete="organization"></label>
 <label>Cargo<input id="cargo" name="cargo" autocomplete="organization-title"></label>
 <label class="full">Tema<select id="tema" name="tema"><option>P&amp;D ANEEL</option><option>Abertura de mercado</option><option>Medição inteligente</option><option>IA aplicada ao setor elétrico</option><option>Estruturação de times e FDE</option><option>Capacitação em produto</option><option>Brazil market entry</option><option>Outro</option></select></label>
 <label class="full">Mensagem<textarea id="msg" name="msg" rows="4"></textarea></label>
-<button class="btn" type="submit">Enviar mensagem</button>
+<div class="sendrow full"><button class="btn" type="submit" data-via="wa">Enviar pelo WhatsApp</button><button class="btn ghost" type="submit" data-via="mail">Enviar por e-mail</button></div>
 <p id="ok" role="status"></p>
 </form>
 </div></section>
@@ -332,18 +334,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
 <script>
 {
-const f=document.getElementById('f'),ok=document.getElementById('ok'),bt=f.querySelector('button');
+const f=document.getElementById('f'),ok=document.getElementById('ok');
+const u=['pamelarugoni','gmail.com'].join('@'),wa='5548998205161';
 const say=t=>{ok.textContent=t;ok.style.display='block'};
-f.addEventListener('submit',async e=>{
+const val=id=>document.getElementById(id).value.trim();
+const body=()=>['Nome: '+val('nome'),'E-mail: '+val('email'),'Empresa: '+val('empresa'),'Cargo: '+val('cargo'),'Tema: '+val('tema'),'',val('msg')].join('\n');
+document.getElementById('mail').addEventListener('click',e=>{e.preventDefault();location.href='mailto:'+u+'?subject='+encodeURIComponent('Contato pelo site')});
+let via='wa';f.querySelectorAll('button[data-via]').forEach(b=>b.addEventListener('click',()=>{via=b.dataset.via}));
+f.addEventListener('submit',e=>{
 e.preventDefault();
-if(f.action.includes('SEU_ID')){say('Formulário ainda não conectado. Configure o ID do Formspree antes de publicar.');return}
-bt.disabled=true;bt.textContent='Enviando';
-try{
-const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
-if(!r.ok)throw 0;
-say('Mensagem enviada. Retorno em breve.');f.reset();
-}catch(x){say('Não foi possível enviar agora. Tente novamente em alguns minutos ou fale comigo pelo LinkedIn.')}
-bt.disabled=false;bt.textContent='Enviar mensagem';
+const t=body();
+if(via==='wa'){window.open('https://wa.me/'+wa+'?text='+encodeURIComponent('Olá Pâmela, vim pelo seu site.\n\n'+t),'_blank','noopener')}
+else{location.href='mailto:'+u+'?subject='+encodeURIComponent('Contato pelo site: '+val('tema'))+'&body='+encodeURIComponent(t)}
+say(via==='wa'?'Abrimos o WhatsApp com a sua mensagem pronta. É só tocar em enviar.':'Abrimos o seu aplicativo de e-mail com a mensagem pronta. É só enviar.');
 });
 }
 </script>
